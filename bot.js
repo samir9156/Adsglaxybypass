@@ -11,7 +11,7 @@ const GITHUB_FILE = 'accounts.txt';
 
 const TARGET_URLS = process.env.TARGET_URLS 
     ? process.env.TARGET_URLS.split(',').map(url => url.trim()).filter(url => url !== '') 
-    : ['https://app.adsgalaxy.online/api/clicks/62/2237426'];
+    : ['https://app.adsgalaxy.online/api/clicks/155/4555590'];
 const PASSWORD = (process.env.BOT_PASSWORD || 'Test@12345').trim();
 
 const RAILWAY_TOKEN = (process.env.RAILWAY_TOKEN || '').trim();
