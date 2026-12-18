@@ -2140,3 +2140,4 @@ linda.jones1229713u@gmail.com | Test@12345 | SUCCESS
 mary.garcia701522l1@gmail.com | Test@12345 | SUCCESS
 robert.brown547148gz@gmail.com | Test@12345 | SUCCESS
 mary.williams714382d5@gmail.com | Test@12345 | SUCCESS
+james.smith637885b6@gmail.com | Test@12345 | SUCCESS
